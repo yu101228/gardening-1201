@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a gardening game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a20;
+    height: 100%;
+    overflow: hidden;
+    font-family: sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    image-rendering: auto;
+  }
+  #bar {
+    width: 100%;
+    max-width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 10px;
+    box-sizing: border-box;
+    color: #fff8e1;
+    font-size: 13px;
+  }
+  #mute {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff8e1;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  #mute:hover { background: rgba(255, 255, 255, 0.3); }
+</style>
+</head>
+<body>
+<div id="bar">
+  <span>Sunpatch Garden — plant, water, harvest, and beat the seasons!</span>
+  <button id="mute" type="button">🔊 Sound: on</button>
+</div>
+<canvas id="garden" width="1280" height="800"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
